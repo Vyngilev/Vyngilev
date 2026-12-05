@@ -1,34 +1,34 @@
-# Привет, я Владимир! 👋
+# Hi, I'm Vladimir! 👋
 
 ### Senior QA Engineer | Backend & API Testing | FinTech & Web3
 
-QA Engineer с более чем 5-летним опытом обеспечения качества программного обеспечения. Специализируюсь на тестировании backend-систем, API-интеграций, финансовых платформ и валидации данных.
+QA Engineer with 5+ years of experience in software quality assurance, specializing in backend systems, API integrations, financial platforms, and data validation.
 
-Объединяю риск-ориентированное тестирование, технический анализ и применение AI для повышения качества продуктов и оптимизации QA-процессов.
+I combine risk-based testing, technical analysis, and AI-assisted engineering to improve product quality and optimize QA workflows.
 
-В настоящее время развиваю компетенции в автоматизации тестирования на Python, разработке AI-агентов и тестировании LLM.
+Currently expanding my expertise in Python test automation, AI agent development, and LLM testing.
 
-## 🚀 Чем я занимаюсь
+## 🚀 What I Do
 
-- Тестирование Backend, REST API, Web и Mobile.
-- Тестирование финансовых систем и платёжных интеграций.
-- Анализ требований, тест-дизайн и риск-ориентированное тестирование.
-- Тестирование баз данных, ETL/BI и валидация данных.
-- Тестирование микросервисных и событийно-ориентированных систем.
-- Оптимизация QA-процессов и разработка тестовой документации.
-- Применение AI-инструментов в QA-процессах.
+- Backend, REST API, web, and mobile testing.
+- Financial systems and payment integration testing.
+- Requirements analysis, test design, and risk-based testing.
+- Database testing, ETL/BI testing, and data validation.
+- Microservices and event-driven systems testing.
+- QA process improvement and test documentation.
+- AI-assisted QA workflows and tooling.
 
-## 🛠️ Технический стек
+## 🛠️ Technical Stack
 
 **API & Backend**
 
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 
-**Базы данных**
+**Databases**
 
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=flat-square&logo=dbeaver&logoColor=white)
 
-**Инфраструктура и мониторинг**
+**Infrastructure & Observability**
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitLab CI/CD](https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Kibana](https://img.shields.io/badge/Kibana-005571?style=flat-square&logo=kibana&logoColor=white)
 
@@ -44,26 +44,26 @@ QA Engineer с более чем 5-летним опытом обеспечен�
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white)
 
-## 🎯 В настоящее время изучаю
+## 🎯 Currently Learning
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
-- Автоматизация API-тестирования на Python.
-- Pytest и Playwright.
-- Архитектура и разработка AI-агентов.
-- Оценка качества и тестирование LLM.
+- Python API test automation.
+- Pytest and Playwright.
+- AI agent architecture and development.
+- LLM evaluation and testing.
 - Prompt Engineering.
-- RAG и обеспечение качества AI-систем.
+- RAG and AI quality assurance.
 
-## 🧠 Инженерные принципы
+## 🧠 Engineering Principles
 
-- Качество продукта начинается с требований.
-- Тестовое покрытие определяется рисками, а не количеством тест-кейсов.
-- Автоматизация должна решать реальные инженерные задачи.
-- Результаты AI требуют валидации и контроля со стороны человека.
-- Надёжность систем начинается с надёжности данных.
+- Quality starts with requirements.
+- Test coverage should be driven by risk, not quantity.
+- Automation should solve real engineering problems.
+- AI-generated results require validation and human oversight.
+- Reliable systems require reliable data.
 
-## 📫 Как связаться со мной
+## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wyngilev/)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Wyngilev)
@@ -71,4 +71,4 @@ QA Engineer с более чем 5-летним опытом обеспечен�
 
 ---
 
-*Создаю надёжное программное обеспечение с помощью тестирования, автоматизации и AI.*
+*Building reliable software through testing, automation, and AI-assisted engineering.*
